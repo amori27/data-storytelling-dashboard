@@ -17,13 +17,6 @@ An interactive **data storytelling dashboard** built with Streamlit and Plotly. 
 - **HTML Export** — Export the full dashboard (charts + data preview) as a standalone HTML report
 - **Clean UI** — Sidebar-driven controls with responsive layout
 
-## Screenshots
-
-<!-- Add screenshots here once you launch the app -->
-| Dashboard View | Chart Configuration |
-|---|---|
-| ![Dashboard](https://via.placeholder.com/600x400?text=Dashboard+Preview) | ![Sidebar](https://via.placeholder.com/400x400?text=Sidebar+Controls) |
-
 ## Quick Start
 
 ```bash
